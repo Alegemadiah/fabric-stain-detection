@@ -1,0 +1,10 @@
+cat << 'EOF' > .gitignore
+dataset/
+runs/
+test_images/
+*.pt
+!weights/best.pt
+__pycache__/
+.env
+*.cache
+EOF
