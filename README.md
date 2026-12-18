@@ -48,6 +48,8 @@ This project uses the [Fabric Stain Dataset](https://www.kaggle.com/datasets/pri
 | <img src="samples/sample1.jpg" height="280" alt="Sample 1" /> | <img src="samples/sample2.jpg" height="280" alt="Sample 2" /> |
 | **Sample 3** | **Sample 4** |
 | <img src="samples/sample3.jpg" height="280" alt="Sample 3" /> | <img src="samples/sample4.jpg" height="280" alt="Sample 4" /> |
+## Model Weights
+You can download the trained `best.pt` weights (40.6 MB) from the [v1.0 Release](https://github.com/Alegemadiah/fabric-stain-detection/releases/tag/v1.0) and place it inside the `weights/` directory.
 ## Quick Start (Inference)
 1. Clone the repository:
 ~~~bash
