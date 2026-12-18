@@ -1,0 +1,7 @@
+cat << 'EOF' > requirements.txt
+ultralytics
+torch
+opencv-python
+numpy
+pyyaml
+EOF
